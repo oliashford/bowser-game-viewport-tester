@@ -4,6 +4,33 @@ A lightweight Chrome extension for testing browser-based games and responsive in
 
 Built for game developers who want to see how their games actually look and feel on different devices, without constantly switching hardware or manually configuring Chrome DevTools.
 
+<table>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/Screenshot%202026-12-12%20at%2009.42.34.png" width="100%">
+    </td>
+    <td width="50%">
+      <img src="screenshots/Screenshot%202026-12-12%20at%2009.42.39.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/Screenshot%202026-12-12%20at%2009.42.44.png" width="100%">
+    </td>
+    <td width="50%">
+      <img src="screenshots/Screenshot%202026-12-12%20at%2009.42.51.png" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="screenshots/Screenshot%202026-12-12%20at%2009.42.57.png" width="100%">
+    </td>
+    <td width="50%">
+      <img src="screenshots/Screenshot%202026-12-12%20at%2009.43.03.png" width="100%">
+    </td>
+  </tr>
+</table>
+
 ## Why Bowser?
 
 Traditional responsive design tools often scale previews to fit the available browser space. While useful for checking layouts, this makes it difficult to judge the real-world size of interface elements.
