@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Game Viewport Tester",
+  "version": "1.1.0",
+  "description": "Test game layouts at fixed viewport dimensions and calibrated physical sizes.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "system.display"
+  ],
+  "action": {
+    "default_title": "Preview this page"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
