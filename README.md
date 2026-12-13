@@ -124,7 +124,7 @@ This compensates for operating system display scaling, including macOS HiDPI con
 
 ### Physical size
 
-Designed primarily for mobile and tablet testing.
+Available for mobile, tablet and desktop testing. For desktop and custom viewports, select Physical size and enter the target screen diagonal in inches. The preview preserves the selected CSS viewport dimensions and aspect ratio. A 16-inch 1080p screen and a 16-inch 1440p screen therefore occupy the same physical area when their aspect ratios match. Desktop diagonal defaults are illustrative and can be changed.
 
 Bowser uses the device's display specifications and your monitor calibration to reproduce the approximate physical dimensions of the target device.
 
@@ -307,6 +307,12 @@ To modify Bowser:
 No compilation or build step is required.
 
 ## Version history
+
+### v1.3.0
+
+- Added configurable physical screen diagonals for desktop and custom viewports.
+- Retained native-pixel mode and per-display calibration.
+- Restored the Pixel 10 preset in the source.
 
 ### v1.2.0
 
